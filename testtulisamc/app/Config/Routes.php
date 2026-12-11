@@ -3,7 +3,7 @@
 use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
-$routes->get('/', 'Home::index');
+$routes->get('/', 'AsetController::index');
 
 //CRUD Aset 
 $routes->get('aset', 'AsetController::index');

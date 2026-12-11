@@ -53,7 +53,6 @@
                 <select name="kondisi" required
                     class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
                     <option value="Baik" <?= $selectedKondisi === 'Baik' ? 'selected' : '' ?>>Baik</option>
-                    <option value="Perbaikan" <?= $selectedKondisi === 'Perbaikan' ? 'selected' : '' ?>>Perbaikan</option>
                     <option value="Rusak" <?= $selectedKondisi === 'Rusak' ? 'selected' : '' ?>>Rusak</option>
                 </select>
             </div>
